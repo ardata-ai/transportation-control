@@ -1,2 +1,5 @@
-/* ריק כברירת מחדל. אם ממלאים כאן URL ומפתח, הם גוברים על קובץ .env.
-   להעתקה: public/config.example.js */
+/* מפתח publishable מיועד לדפדפן. ההגנה על הנתונים היא RLS ב-Supabase. */
+window.SUPABASE_CONFIG = {
+  url: 'https://jdngkzzevffgnxmvjwhz.supabase.co',
+  anonKey: 'sb_publishable_2kTtkx8UDPEK6nyhTVxgvw__9DgHW01'
+};
